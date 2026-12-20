@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiGateway/ApiGateway.csproj" />
+    <Project Path="src/OrdersService/OrdersService.csproj" />
+    <Project Path="src/PaymentsService/PaymentsService.csproj" />
+    <Project Path="src/VyshMarket.Common/VyshMarket.Common.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PaymentsService.Tests/PaymentsService.Tests.csproj" />
+  </Folder>
+</Solution>
